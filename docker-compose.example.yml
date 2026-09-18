@@ -1,0 +1,26 @@
+# EXAMPLE ONLY — copy to a private path on the runner host and fill placeholders.
+# Do not commit real tokens or private bind paths to git.
+services:
+  gh-runner:
+    image: ghcr.io/aafoods/aafi-github-runner:chromium
+    container_name: github-runner-1
+    restart: unless-stopped
+    environment:
+      REPO_URL: https://github.com/OWNER/REPO
+      ACCESS_TOKEN: "<<< PASTE GITHUB PAT HERE >>>"
+      RUNNER_NAME: github-runner-1
+      RUNNER_SCOPE: repo
+      LABELS: self-hosted,linux,x64
+      RUNNER_WORKDIR: /runner/work
+      EPHEMERAL: "false"
+      DISABLE_AUTO_UPDATE: "true"
+      GRADLE_USER_HOME: /gradle
+      TESTCONTAINERS_HOST_OVERRIDE: host.docker.internal
+      TESTCONTAINERS_RYUK_DISABLED: "true"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./data/work:/runner/work
+      - ./data/gradle:/gradle
+    mem_limit: 12g
