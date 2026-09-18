@@ -30,7 +30,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/aafoods/aafi-github-runner
+          images: ghcr.io/aafoods/chromium-gh-runner
           tags: |
             type=raw,value=chromium,enable={{is_default_branch}}
             type=sha,prefix=chromium-

@@ -1,5 +1,5 @@
 # Self-hosted GitHub Actions runner image with Google Chrome for headless browser tests.
-# Build: docker build -t aafi-github-runner:chromium .
+# Build: docker build -t chromium-gh-runner:chromium .
 # Base is digest-pinned (not :latest). Bump the digest deliberately when upgrading myoung34/github-runner.
 # install-chromium.sh installs google-chrome-stable from Google's amd64 .deb.
 FROM myoung34/github-runner@sha256:0bdccd07a22cb191ec7787747543789dbf7a4ccac33eb5e7073defc1a199f9c8

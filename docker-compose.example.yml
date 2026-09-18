@@ -2,7 +2,7 @@
 # Do not commit real tokens or private bind paths to git.
 services:
   gh-runner:
-    image: ghcr.io/aafoods/aafi-github-runner:chromium
+    image: ghcr.io/aafoods/chromium-gh-runner:chromium
     container_name: github-runner-1
     restart: unless-stopped
     environment:

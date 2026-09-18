@@ -1,8 +1,8 @@
-# aafi-github-runner
+# chromium-gh-runner
 
 Public image for self-hosted GitHub Actions runners with Google Chrome (for headless Karma/`ng test`).
 
-**Published image:** `ghcr.io/aafoods/aafi-github-runner:chromium`
+**Published image:** `ghcr.io/aafoods/chromium-gh-runner:chromium`
 
 This repository contains only the Docker build for that image and a **sample** compose file. It does not include application source, credentials, or private host configuration.
 
@@ -34,7 +34,7 @@ docker exec -i github-runner-1 bash < verify-chromium.sh
 ## Build locally (optional)
 
 ```bash
-docker build -t aafi-github-runner:chromium .
+docker build -t chromium-gh-runner:chromium .
 ```
 
 CI on this repo builds and pushes to GHCR on pushes to `main` and on version tags.

@@ -24,7 +24,7 @@ for c in "${candidates[@]}"; do
 done
 
 if [[ -z "$bin" ]]; then
-  echo "Chromium/Chrome not found. Rebuild or pull the aafi-github-runner:chromium image." >&2
+  echo "Chromium/Chrome not found. Rebuild or pull the chromium-gh-runner:chromium image." >&2
   echo "Tried: ${candidates[*]}" >&2
   exit 1
 fi
