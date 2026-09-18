@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install Google Chrome stable (amd64 .deb) for Karma ChromeHeadlessCI on the
-# self-hosted runner image. Used by docs/runners/Dockerfile. Can also be run
+# self-hosted runner image. # Used by the Dockerfile in this repo. Can also be run
 # once via docker exec for emergency recovery; that does not survive recreate.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
